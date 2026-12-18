@@ -3,6 +3,13 @@
 All notable changes to `@andrew22lane/bbe`. Tags are the source of truth; this file explains
 what changed and why, in plain terms, for a consumer deciding whether to bump.
 
+## Unreleased: a LICENSE file
+
+The repo is public so sites can install it by git tag, but it carried no license and
+`package.json` said `UNLICENSED`. A `LICENSE` file now says who may use it: Design Hacker Inc.
+and its clients, inside work Design Hacker built for them, as their signed agreement allows.
+`package.json` points at it (`SEE LICENSE IN LICENSE`). No code changed, so nothing to bump.
+
 ## v1.8.1: selector lists inside :where() and :is(), and kit-pack parity from kit.url
 
 Two defects found on 2026-09-30, one in the kit check and one in the v1.8.0 kit-pack WARN.
